@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">Club Editor</string>
+    <string name="splash_title">CLUB EDITOR</string>
+    <string name="splash_subtitle">libros a tu casa</string>
+    <string name="welcome_title">Bienvenido a\nClub Editor</string>
+    <string name="welcome_subtitle">Descubre libros, ofertas y pedidos a domicilio</string>
+    <string name="login_title">Club Editor</string>
+    <string name="login_subtitle">Registro, inicio de sesion y biometria</string>
+    <string name="hint_email">Correo electronico</string>
+    <string name="hint_password">Contrasena</string>
+    <string name="action_login">Iniciar sesion</string>
+    <string name="action_register_account">Registrar cuenta</string>
+    <string name="action_register">Registrarse</string>
+    <string name="action_biometric">Usar huella / rostro</string>
+    <string name="action_recover_password">Recuperar contrasena</string>
+    <string name="register_reserved">Pantalla de registro reservada para futura actualizacion</string>
+    <string name="hint_name">Nombre</string>
+    <string name="hint_phone">Celular</string>
+    <string name="hint_product_name">Nombre del producto</string>
+    <string name="hint_description">Descripcion</string>
+    <string name="hint_price">Precio</string>
+    <string name="hint_stock">Stock</string>
+    <string name="action_gallery">Imagen desde galeria</string>
+    <string name="action_camera">Imagen desde camara</string>
+</resources>

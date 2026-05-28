@@ -1,0 +1,70 @@
+[
+    {
+        "merged": "C:\\Users\\ediso\\.gradle\\daemon\\8.7\\com.clubeditor.books.app-debug-5:\\drawable_hunger_games_delux.png.flat",
+        "source": "C:\\Users\\ediso\\.gradle\\daemon\\8.7\\com.clubeditor.books.app-main-7:\\drawable\\hunger_games_delux.png"
+    },
+    {
+        "merged": "com.clubeditor.books.app-debug-5:/layout_activity_welcome.xml.flat",
+        "source": "com.clubeditor.books.app-main-7:/layout/activity_welcome.xml"
+    },
+    {
+        "merged": "com.clubeditor.books.app-debug-5:/layout_dialog_product.xml.flat",
+        "source": "com.clubeditor.books.app-main-7:/layout/dialog_product.xml"
+    },
+    {
+        "merged": "C:\\Users\\ediso\\.gradle\\daemon\\8.7\\com.clubeditor.books.app-debug-5:\\drawable_card_white.xml.flat",
+        "source": "C:\\Users\\ediso\\.gradle\\daemon\\8.7\\com.clubeditor.books.app-main-7:\\drawable\\card_white.xml"
+    },
+    {
+        "merged": "com.clubeditor.books.app-debug-5:/layout_dialog_user.xml.flat",
+        "source": "com.clubeditor.books.app-main-7:/layout/dialog_user.xml"
+    },
+    {
+        "merged": "C:\\Users\\ediso\\.gradle\\daemon\\8.7\\com.clubeditor.books.app-debug-5:\\drawable_btn_outline.xml.flat",
+        "source": "C:\\Users\\ediso\\.gradle\\daemon\\8.7\\com.clubeditor.books.app-main-7:\\drawable\\btn_outline.xml"
+    },
+    {
+        "merged": "C:\\Users\\ediso\\.gradle\\daemon\\8.7\\com.clubeditor.books.app-debug-5:\\drawable_btn_blue.xml.flat",
+        "source": "C:\\Users\\ediso\\.gradle\\daemon\\8.7\\com.clubeditor.books.app-main-7:\\drawable\\btn_blue.xml"
+    },
+    {
+        "merged": "C:\\Users\\ediso\\.gradle\\daemon\\8.7\\com.clubeditor.books.app-debug-5:\\drawable_ic_book_logo.xml.flat",
+        "source": "C:\\Users\\ediso\\.gradle\\daemon\\8.7\\com.clubeditor.books.app-main-7:\\drawable\\ic_book_logo.xml"
+    },
+    {
+        "merged": "C:\\Users\\ediso\\.gradle\\daemon\\8.7\\com.clubeditor.books.app-debug-5:\\drawable_harry_potter_marauder.png.flat",
+        "source": "C:\\Users\\ediso\\.gradle\\daemon\\8.7\\com.clubeditor.books.app-main-7:\\drawable\\harry_potter_marauder.png"
+    },
+    {
+        "merged": "C:\\Users\\ediso\\.gradle\\daemon\\8.7\\com.clubeditor.books.app-debug-5:\\drawable_screen_background.xml.flat",
+        "source": "C:\\Users\\ediso\\.gradle\\daemon\\8.7\\com.clubeditor.books.app-main-7:\\drawable\\screen_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\ediso\\.gradle\\daemon\\8.7\\com.clubeditor.books.app-debug-5:\\drawable_header_purple.xml.flat",
+        "source": "C:\\Users\\ediso\\.gradle\\daemon\\8.7\\com.clubeditor.books.app-main-7:\\drawable\\header_purple.xml"
+    },
+    {
+        "merged": "C:\\Users\\ediso\\.gradle\\daemon\\8.7\\com.clubeditor.books.app-debug-5:\\drawable_card_aqua.xml.flat",
+        "source": "C:\\Users\\ediso\\.gradle\\daemon\\8.7\\com.clubeditor.books.app-main-7:\\drawable\\card_aqua.xml"
+    },
+    {
+        "merged": "C:\\Users\\ediso\\.gradle\\daemon\\8.7\\com.clubeditor.books.app-debug-5:\\drawable_principito.webp.flat",
+        "source": "C:\\Users\\ediso\\.gradle\\daemon\\8.7\\com.clubeditor.books.app-main-7:\\drawable\\principito.webp"
+    },
+    {
+        "merged": "C:\\Users\\ediso\\.gradle\\daemon\\8.7\\com.clubeditor.books.app-debug-5:\\drawable_btn_purple.xml.flat",
+        "source": "C:\\Users\\ediso\\.gradle\\daemon\\8.7\\com.clubeditor.books.app-main-7:\\drawable\\btn_purple.xml"
+    },
+    {
+        "merged": "com.clubeditor.books.app-debug-5:/layout_activity_login.xml.flat",
+        "source": "com.clubeditor.books.app-main-7:/layout/activity_login.xml"
+    },
+    {
+        "merged": "C:\\Users\\ediso\\.gradle\\daemon\\8.7\\com.clubeditor.books.app-debug-5:\\drawable_dog_man_1.webp.flat",
+        "source": "C:\\Users\\ediso\\.gradle\\daemon\\8.7\\com.clubeditor.books.app-main-7:\\drawable\\dog_man_1.webp"
+    },
+    {
+        "merged": "com.clubeditor.books.app-debug-5:/layout_activity_splash.xml.flat",
+        "source": "com.clubeditor.books.app-main-7:/layout/activity_splash.xml"
+    }
+]

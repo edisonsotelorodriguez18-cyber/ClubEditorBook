@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="club_aqua">#8BE7E4</color>
+    <color name="club_blue">#00B9EA</color>
+    <color name="club_purple">#2400B8</color>
+    <color name="club_soft">#F7FBFF</color>
+    <color name="club_text">#111111</color>
+    <dimen name="button_height">48dp</dimen>
+    <dimen name="card_padding_horizontal">24dp</dimen>
+    <dimen name="card_padding_vertical">30dp</dimen>
+    <dimen name="field_padding_horizontal">14dp</dimen>
+    <dimen name="field_padding_vertical">8dp</dimen>
+    <dimen name="login_padding_horizontal">24dp</dimen>
+    <dimen name="login_padding_top">42dp</dimen>
+    <dimen name="logo_size">220dp</dimen>
+    <dimen name="screen_padding">28dp</dimen>
+    <dimen name="space_large">60dp</dimen>
+    <string name="action_biometric">Usar huella / rostro</string>
+    <string name="action_camera">Imagen desde camara</string>
+    <string name="action_gallery">Imagen desde galeria</string>
+    <string name="action_login">Iniciar sesion</string>
+    <string name="action_recover_password">Recuperar contrasena</string>
+    <string name="action_register">Registrarse</string>
+    <string name="action_register_account">Registrar cuenta</string>
+    <string name="app_name">Club Editor</string>
+    <string name="firebase_api_key">REEMPLAZA_API_KEY</string>
+    <string name="firebase_app_id">REEMPLAZA_APP_ID</string>
+    <string name="firebase_project_id">REEMPLAZA_PROJECT_ID</string>
+    <string name="firebase_storage_bucket">REEMPLAZA_PROJECT_ID.appspot.com</string>
+    <string name="gcm_defaultSenderId" translatable="false">321842854562</string>
+    <string name="google_api_key" translatable="false">AIzaSyCBxK8EU03jhVYGbMQkzuxLgXlZxBzWfBU</string>
+    <string name="google_app_id" translatable="false">1:321842854562:android:a3b806d811152685fd35fb</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyCBxK8EU03jhVYGbMQkzuxLgXlZxBzWfBU</string>
+    <string name="google_storage_bucket" translatable="false">clubeditor-6aaf3.firebasestorage.app</string>
+    <string name="hint_description">Descripcion</string>
+    <string name="hint_email">Correo electronico</string>
+    <string name="hint_name">Nombre</string>
+    <string name="hint_password">Contrasena</string>
+    <string name="hint_phone">Celular</string>
+    <string name="hint_price">Precio</string>
+    <string name="hint_product_name">Nombre del producto</string>
+    <string name="hint_stock">Stock</string>
+    <string name="login_subtitle">Registro, inicio de sesion y biometria</string>
+    <string name="login_title">Club Editor</string>
+    <string name="payment_checkout_url">https://secure.payco.co/checkout.php</string>
+    <string name="project_id" translatable="false">clubeditor-6aaf3</string>
+    <string name="register_reserved">Pantalla de registro reservada para futura actualizacion</string>
+    <string name="splash_subtitle">libros a tu casa</string>
+    <string name="splash_title">CLUB EDITOR</string>
+    <string name="welcome_subtitle">Descubre libros, ofertas y pedidos a domicilio</string>
+    <string name="welcome_title">Bienvenido a\nClub Editor</string>
+    <style name="AppTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:statusBarColor">@color/club_purple</item>
+        <item name="android:navigationBarColor">@color/club_purple</item>
+        <item name="android:colorAccent">@color/club_blue</item>
+    </style>
+</resources>
